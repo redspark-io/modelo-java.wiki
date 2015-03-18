@@ -1,7 +1,10 @@
-### Docker
+## Docker
+
+###Installation:
+
 [Link to Installation Section](https://www.docker.com/)
 
-##### Mac OSX
+####* Mac OSX
 [Link to Installation Section on Mac](https://docs.docker.com/installation/mac/)
 
 Run this once after install docker in your console to add the hostname "http://docker" to you hosts:
