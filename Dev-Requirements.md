@@ -1,5 +1,5 @@
 ##Requirements:
-| Requirement   |      Link      |
+| Name   |      Link      |
 |----------|:-------------:|
 Maven | [http://maven.apache.org/](http://maven.apache.org/)
 JDK8 Oracle | [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
